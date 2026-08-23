@@ -23,6 +23,7 @@ import drawing from "../../assets/Img/drawing.png"
 import Adat1 from "../../assets/Img/adats1.png"
 import Adat2 from "../../assets/Img/adat2.png"
 import Khitanan1 from "../../assets/Img/Khitanan1.png"
+import B3 from "../../assets/Img/bs3.png"
 
 // best 
 // modern
@@ -70,8 +71,16 @@ export const Thema = [
     price: 250000,
     demo: "https://best-seller2.vercel.app/Custom%20Tamu",
   },
-   {
+    {
     id: 6,
+    category: "best",
+    title: "BS-3",
+    image: B3,
+    price: 250000,
+    demo: "https://best-seller3.vercel.app/Custom%20Tamu",
+  },
+   {
+    id: 7,
     category: "modern",
     title: "Tema Kids Drawing",
     image: drawing,
@@ -80,7 +89,7 @@ export const Thema = [
   },
 
    {
-    id: 7,
+    id: 8,
     category: "nopoto",
     title: "TP-2 + Adat",
     image: TP2,
@@ -89,7 +98,7 @@ export const Thema = [
   },
 
   {
-    id: 8,
+    id: 9,
     category: "nopoto",
     title: "TP-1",
     image: TP1,
@@ -99,7 +108,7 @@ export const Thema = [
  
 
    {
-    id: 9,
+    id: 10,
     category: "modern",
     title: "Tema Netflix",
     image: nikahflix,
@@ -108,7 +117,7 @@ export const Thema = [
   },
  
  {
-    id: 10,
+    id: 11,
     category: "modern",
     title: "Tema Bunga",
     image: Bunga,

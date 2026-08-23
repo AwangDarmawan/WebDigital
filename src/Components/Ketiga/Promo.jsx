@@ -8,7 +8,7 @@ import {
 
 export default function Promo() {
   const promoEndDate = new Date(
-    "2026-07-31T23:59:59"
+    "2026-12-31T23:59:59"
     // 31 Juli 2026
   );
 
