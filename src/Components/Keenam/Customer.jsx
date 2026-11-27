@@ -1,8 +1,9 @@
 
 import customer1 from "../../assets/Img/Ndah.png";
-import customer2 from "../../assets/Img/Wedding3.png";
+import customer2 from "../../assets/Img/boy&delia.png";
 import customer3 from "../../assets/Img/Imam.jpg";
 import customer4 from "../../assets/Img/Denz.jpg";
+import customer5 from "../../assets/Img/Saly.png"
 
 export const Customer = [
 
@@ -15,7 +16,7 @@ export const Customer = [
   {
     id: 2,
     image: customer2,
-    name: "Putra & Partner",
+    name: "Boy & Delia",
     type: "Wedding Invitation",
   },
   {
@@ -28,6 +29,12 @@ export const Customer = [
     id: 4,
     image: customer4,
     name: "Rizki & Partner",
+    type: "Wedding Invitation",
+  },
+{
+    id: 5,
+    image: customer5,
+    name: "Adit & Sally",
     type: "Wedding Invitation",
   },
   

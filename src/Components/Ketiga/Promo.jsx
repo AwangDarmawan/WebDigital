@@ -192,7 +192,7 @@ export default function Promo() {
           "
           >
             <Clock3 size={16} />
-            Promo berakhir 31 Juli 2026
+            Promo berakhir 31 Desember 2026
           </div>
         </div>
       </div>

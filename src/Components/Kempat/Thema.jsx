@@ -36,7 +36,7 @@ export const Thema = [
     category: "adat",
     title: "Motion + Adat 1",
     image: Adat1,
-    price: 250000,
+    price: 380000 ,
     demo: "https://tema-adat-1.vercel.app/Custom%20Tamu",
   },
   {
@@ -44,7 +44,7 @@ export const Thema = [
     category: "adat",
     title: "Motion + Adat 2",
     image: Adat2,
-    price: 250000,
+    price: 380000 ,
     demo: "https://tema-adat-2.vercel.app/Custom%20Tamu",
   },
     {
@@ -52,7 +52,7 @@ export const Thema = [
     category: "best",
     title: "BS-1",
     image: B1,
-    price: 250000,
+    price: 380000 ,
     demo: "https://wedding-b1.vercel.app/Tamu",
   },
     {
@@ -60,7 +60,7 @@ export const Thema = [
     category: "tasyakuran",
     title: "Khitanan-1",
     image: Khitanan1,
-    price: 250000,
+    price: 380000 ,
     demo: "https://khitanan-1.vercel.app/Custom%20Tamu",
   },
       {
@@ -68,7 +68,7 @@ export const Thema = [
     category: "best",
     title: "BS-2",
     image: B2,
-    price: 250000,
+    price: 380000 ,
     demo: "https://best-seller2.vercel.app/Custom%20Tamu",
   },
     {
@@ -76,7 +76,7 @@ export const Thema = [
     category: "best",
     title: "BS-3",
     image: B3,
-    price: 250000,
+    price: 380000 ,
     demo: "https://best-seller3.vercel.app/Custom%20Tamu",
   },
    {
@@ -84,7 +84,7 @@ export const Thema = [
     category: "modern",
     title: "Tema Kids Drawing",
     image: drawing,
-    price: 200000,
+    price: 380000 ,
     demo: "https://weeding-drawing.vercel.app/Custom%20Tamu",
   },
 
@@ -93,7 +93,7 @@ export const Thema = [
     category: "nopoto",
     title: "TP-2 + Adat",
     image: TP2,
-    price: 200000,
+    price: 250000,
     demo: "https://wedding-tp-2.vercel.app/Custom%20tamu",
   },
 
@@ -102,7 +102,7 @@ export const Thema = [
     category: "nopoto",
     title: "TP-1",
     image: TP1,
-    price: 200000,
+    price: 250000,
     demo: "https://wedding-tp1.vercel.app/Tamu",
   },
  
@@ -112,7 +112,7 @@ export const Thema = [
     category: "modern",
     title: "Tema Netflix",
     image: nikahflix,
-    price: 200000,
+    price: 380000,
     demo: "https://nikahflix.vercel.app/Tamu",
   },
  
@@ -121,7 +121,7 @@ export const Thema = [
     category: "modern",
     title: "Tema Bunga",
     image: Bunga,
-    price: 200000,
+    price: 250000,
     demo: "https://wedding-alpi-ndah.vercel.app/Tamu",
   },
 
