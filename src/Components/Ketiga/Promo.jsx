@@ -8,7 +8,7 @@ import {
 
 export default function Promo() {
   const promoEndDate = new Date(
-    "2026-12-31T23:59:59"
+    "2027-02-31T23:59:59"
     // 31 Juli 2026
   );
 
@@ -192,7 +192,7 @@ export default function Promo() {
           "
           >
             <Clock3 size={16} />
-            Promo berakhir 31 Desember 2026
+            Promo berakhir 31 February 2027
           </div>
         </div>
       </div>

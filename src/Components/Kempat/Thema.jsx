@@ -14,7 +14,7 @@ export const DISCOUNT = 60;
 
 import nikahflix from "../../assets/Img/nikahflix.png";
 import Bunga from "../../assets/Img/Bunga3.png";
-// import Alam from "../../assets/Img/Alam.png";
+import Alam from "../../assets/Img/alam1.png";
 import B1 from "../../assets/Img/bs1.png";
 import B2 from "../../assets/Img/bs2.png"
 import TP1 from "../../assets/Img/Tp1.png"
@@ -36,7 +36,7 @@ export const Thema = [
     category: "adat",
     title: "Motion + Adat 1",
     image: Adat1,
-    price: 380000 ,
+    price: 390000 ,
     demo: "https://tema-adat-1.vercel.app/Custom%20Tamu",
   },
   {
@@ -94,7 +94,7 @@ export const Thema = [
     title: "TP-2 + Adat",
     image: TP2,
     price: 250000,
-    demo: "https://wedding-tp-2.vercel.app/Custom%20tamu",
+    demo: "https://wedding-mboydeliya.vercel.app/tamu",
   },
 
   {
@@ -123,6 +123,14 @@ export const Thema = [
     image: Bunga,
     price: 250000,
     demo: "https://wedding-alpi-ndah.vercel.app/Tamu",
+  },
+   {
+    id: 12,
+    category: "modern",
+    title: "Tema Alam",
+    image: Alam,
+    price: 250000,
+    demo: "https://sally-adit.vercel.app/tamu",
   },
 
    
