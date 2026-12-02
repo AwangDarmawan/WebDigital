@@ -68,7 +68,7 @@ export const Thema = [
     category: "best",
     title: "BS-2",
     image: B2,
-    price: 380000 ,
+    price: 390000 ,
     demo: "https://best-seller2.vercel.app/Custom%20Tamu",
   },
     {
@@ -76,7 +76,7 @@ export const Thema = [
     category: "best",
     title: "BS-3",
     image: B3,
-    price: 380000 ,
+    price: 390000 ,
     demo: "https://best-seller3.vercel.app/Custom%20Tamu",
   },
    {
@@ -129,7 +129,7 @@ export const Thema = [
     category: "modern",
     title: "Tema Alam",
     image: Alam,
-    price: 250000,
+    price: 380000,
     demo: "https://sally-adit.vercel.app/tamu",
   },
 
